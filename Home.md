@@ -2,7 +2,7 @@
 
 **Welcome! Here you will find all of the project's documentation.**
 
-**Team Roster:** Lead Jeffrey Jernstrom,
+**Team Roster:** Lead Jeffrey Jernstrom, Austin Britton,
 
 ## Wiki Editing Tutorial
 
