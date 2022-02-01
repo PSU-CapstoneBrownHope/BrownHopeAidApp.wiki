@@ -1,12 +1,17 @@
 # PSU Capstone Project: Brown Hope
 
-Welcome! Here you will find all of the projects documentation.
+**Welcome! Here you will find all of the project's documentation.**
 
-Team Roster: Lead Jeffrey Jernstrom,
+**Team Roster:** Lead Jeffrey Jernstrom,
+
+## Wiki Editing Tutorial
 
 To edit this wiki it is *preferred* that you use a git workflow so that we can all get a little practice working together while the stakes are still low.
 
-This tutorial assumes that you have git installed on your machine. vsCode is an excellent tool for editing markdo
+This tutorial assumes that you have git installed on your machine. VSCode is an excellent IDE and has some great extensions for editing markdown:
+[markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
+and
+[Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 
 To get started, clone this wiki to your local machine:
 
