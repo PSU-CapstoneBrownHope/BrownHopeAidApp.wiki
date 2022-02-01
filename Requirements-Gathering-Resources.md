@@ -1,8 +1,10 @@
 # Requirements Gathering Resources  
 
+Here we have collected the project's external resources into one place to help the research process.
 - [Requirements Gathering Resources](#requirements-gathering-resources)
   - [Timeline](#timeline)
   - [Collaboration Tools](#collaboration-tools)
+  - [Stakeholder / Sponsor Information](#stakeholder--sponsor-information)
   - [Source Material](#source-material)
     - [Previous Team's Work](#previous-teams-work)
   - [Requirements Guide / Template](#requirements-guide--template)
