@@ -2,7 +2,7 @@
 
 **Welcome! Here you will find all of the project's documentation.**
 
-**Team Roster:** Lead Jeffrey Jernstrom, Austin Britton, Mack Foggia
+**Team Roster:** Lead Jeffrey Jernstrom, Austin Britton, Mack, Jim Liu, 
 
 ## Wiki Editing Tutorial
 
