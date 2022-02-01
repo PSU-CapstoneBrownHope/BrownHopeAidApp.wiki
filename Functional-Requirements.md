@@ -1,4 +1,3 @@
-# Functional Requirements
 
 **Functional Requirements** may involve calculations, technical details, data manipulation and processing, and other specific functionality that define what a system is supposed to accomplish. 
 

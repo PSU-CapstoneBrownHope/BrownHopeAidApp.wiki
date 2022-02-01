@@ -1,29 +1,6 @@
 # Requirements Gathering Resources  
 
 Here we have collected the project's external resources into one place to help the research process.
-- [Requirements Gathering Resources](#requirements-gathering-resources)
-  - [Timeline](#timeline)
-  - [Collaboration Tools](#collaboration-tools)
-  - [Stakeholder / Sponsor Information](#stakeholder--sponsor-information)
-  - [Source Material](#source-material)
-    - [Previous Team's Work](#previous-teams-work)
-  - [Requirements Guide / Template](#requirements-guide--template)
-
-## Timeline
-
-Week 5:
-
-Week 6:
-
-Week 7:
-
-Week 8:
-
-Week 9:
-
-Week 10:
-
-Finals Week:
 
 ## Collaboration Tools
 
@@ -69,7 +46,3 @@ tracy@brownhope.org
 [Final Project Document](https://drive.google.com/file/d/11wJ5kt6maWbB6SgwJqXYq-XE8Hhe2ypC/view?usp=sharing)
 
 [Project Feedback](https://docs.google.com/document/d/1jrNlMkj2SRJAzNdr2NIusyr_FAXLW4ZAmJSoWRrYlUg/edit?usp=sharing)
-
-## Requirements Guide / Template
-
-Comming soon...
