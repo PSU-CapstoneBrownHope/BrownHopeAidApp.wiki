@@ -1,5 +1,3 @@
-# Requirements Gathering Resources  
-
 Here we have collected the project's external resources into one place to help the research process.
 
 ## Collaboration Tools
