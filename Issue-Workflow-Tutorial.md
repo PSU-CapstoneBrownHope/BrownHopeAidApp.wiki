@@ -35,3 +35,5 @@ We don't yet have a milestone or a pull request to associate with this issue, bu
 Finally, click the *Submit Issue* button in the lower right and there you have it. You have just created a new issue and it should now show up in the *To Do* column of our project board.
 
 There are many more cool things we can do with issues and will end up exploring them in the future. When you are ready, move that issue on the project board to *in progress* and update the wiki with a new requirement.
+
+Remember to pull the most version to your local machine before you start your work.
