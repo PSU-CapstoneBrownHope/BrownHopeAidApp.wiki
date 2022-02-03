@@ -6,7 +6,7 @@ This should be contrasted with **non-functional requirements**, which specify ov
 
 ## List of Functional Requirements
 
-**All requirements are pending review**
+**----All requirements are pending review----**
 
 Primary functions of this app:
 * Allow users to create and edit their account with Brown Hope (this info is stored in AirTable)
