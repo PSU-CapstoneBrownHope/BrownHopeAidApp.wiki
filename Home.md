@@ -63,4 +63,4 @@ It is important that when you want to continue editing the wiki that you are wor
 ```
 git pull origin master
 ```
-What now? Check out our [Issue Workflow Tutorial](Issue-Workflow-Tutorial.md)
+What now? Update the Project Board to show the group you have completed this tutorial. 
