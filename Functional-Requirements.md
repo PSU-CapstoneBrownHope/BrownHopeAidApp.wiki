@@ -5,3 +5,11 @@ This should be contrasted with **non-functional requirements**, which specify ov
 [^1]: https://en.wikipedia.org/wiki/Functional_requirement
 
 ## List of Functional Requirements
+
+**All requirements are pending review**
+
+Primary functions of this app:
+* Allow users to create and edit their account with Brown Hope (this info is stored in AirTable)
+* Allow users to apply for aid
+* Allow users to donate money, items, or services
+* Track donations from both giver and receiver perspectives
