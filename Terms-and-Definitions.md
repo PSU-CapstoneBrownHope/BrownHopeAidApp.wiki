@@ -1,8 +1,6 @@
 **Terms and Definitions**
 
-This portion of the research has been created to define any terms that commonaly appear in the research documentation.
-
-## List of Functional Requirements
+This portion of the research has been created to define any terms that commonly appear in the research documentation.
 
 **----All requirements are pending review----most information comes from previous term's requirements document----**
 
