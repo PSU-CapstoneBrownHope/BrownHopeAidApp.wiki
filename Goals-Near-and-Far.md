@@ -30,7 +30,7 @@
 - Backend Design
 - Implementing the Dev Ops design 
 
-### Forth Sprint (2 Weeks)
+### Fourth Sprint (2 Weeks)
 
 - Project Document
 - Project Presentation
