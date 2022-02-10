@@ -16,6 +16,8 @@
 
 2/10 - 2/17
 
+- Review the old repo
+- Get old repo Running
 - Project Design
   - System Architecture Diagram
   - System Architecture Description
