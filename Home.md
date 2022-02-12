@@ -15,7 +15,7 @@ and
 
 To get started, clone this wiki to your local machine:
 
-```
+```bash
 git clone https://github.com/PSU-CapstoneBrownHope/projectResearch.wiki.git
 ```
 
@@ -23,7 +23,7 @@ You now should have a local copy of our wiki. You could now start making changes
 
 Let's create a new branch and switch to it:
 
-```
+```bash
 git checkout -b yourname-edit-home
 ```
 
@@ -33,14 +33,14 @@ In the ```home.md``` file add your name to the team roster.
 
 Let's stage this change that you have just made and commit it:
 
-```
+```bash
 git add .
 git commit -m "Added my name to the Home page"
 ```
 
 Once you have finished your work and are ready to add it to the main branch you will push those changes to our remote repository:
 
-```
+```bash
 git push origin yourname-edit-home
 ```
 
@@ -48,7 +48,7 @@ Unfortunately, unlike our code repository, the wiki repository has no way to sho
 
 For now, to get around this problem, we will be merging to the local master branch and pushing directly from there to the remote master branch:
 
-```
+```bash
 git checkout master
 
 git merge yourname-edit-home
@@ -60,7 +60,8 @@ And just like that, you should now be able to see the changes that you made to t
 
 It is important that when you want to continue editing the wiki that you are working with the most recent version. That is why you should pull from master before you start working in the future.
 
-```
+```bash
 git pull origin master
 ```
+
 What now? Update the Project Board to show the group you have completed this tutorial. 
