@@ -4,10 +4,9 @@
 
 ## List of Non-Functional Requirements
 
-**----All requirements are pending review----most information comes from previous term's requirements document----**
-
 ### Non-functional User Requirements
-Many users do not have access to desktops or laptops, so it is important that the project be easy to access and use on any mobile device.
+* Should be easy to access and use on any mobile device
+* Ease of use and minimizing complication is high priority - many users may not be tech-savvy
 
 ### Non-functional System Requirements
 Since this software will contain and update private information including residential addresses, data and information privacy and security are crucial. In addition to prioritizing information security throughout the system, the development team should:
