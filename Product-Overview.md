@@ -11,6 +11,8 @@ From a BRF volunteer perspective, our software represents a thin layer over thei
 * View user's profiles
 * Update the status of a user’s aid application / delivery
 
+![userJourney1.png](images/userJourney1.png)
+
 
 
 
