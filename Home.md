@@ -2,7 +2,7 @@
 
 **Welcome! Here you will find all of the project's documentation.**
 
-**Team Roster:** Lead Jeffrey Jernstrom, Austin Britton, Mack Foggia, Jim Liu, Blake Loveless, Adrian Perez Gonzalez
+**Team Roster:** Lead Jeffrey Jernstrom, Austin Britton, Mack Foggia, Jim Liu, Blake Loveless, Adrian Perez Gonzalez, Natasha Needham
 
 ## Wiki Editing Tutorial
 
