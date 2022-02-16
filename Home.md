@@ -49,11 +49,11 @@ Unfortunately, unlike our code repository, the wiki repository has no way to sho
 For now, to get around this problem, we will be merging to the local master branch and pushing directly from there to the remote master branch:
 
 ```bash
-git checkout master
+git checkout main
 
 git merge yourname-edit-home
 
-git push origin master
+git push origin main
 ```
 
 And just like that, you should now be able to see the changes that you made to the wiki!
@@ -61,7 +61,7 @@ And just like that, you should now be able to see the changes that you made to t
 It is important that when you want to continue editing the wiki that you are working with the most recent version. That is why you should pull from master before you start working in the future.
 
 ```bash
-git pull origin master
+git pull origin main
 ```
 
 What now? Update the Project Board to show the group you have completed this tutorial. 
