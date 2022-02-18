@@ -18,10 +18,7 @@ Users are assumed to have mobile phone or email address and have the means to ac
 
 ## Acceptance Criteria
 
-- An applicant can verify their connection to a record in the Airtable with an email or mobile phone number
-- After verification an applicant can:
-  - View select portions of their associated record
-  - View the status of their application
+- An applicant can view the status of their application 
 - An applicant can become a user by creating an account
 - After authentication a user can:
   - View select portions of their associated record
