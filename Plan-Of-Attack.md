@@ -6,7 +6,7 @@ Applicants fill out an "Application for Aid" via an Airtable form that creates a
 
 ## Proposed Solution
 
-An applicant creates an account on a webapp that verifies their connection with a record and establishes authentication credentials for future access as users. Users of the webapp will be able to view and edit select portions of their Airtable records and check the status of their application. Non-user-applicants will be able (after verification) to view select portions of their record and check the progress of their application.
+An applicant creates an account on a webapp that verifies their connection with a record and establishes authentication credentials for future access as users. Users of the webapp will be able to view and edit select portions of their Airtable records and check the status of their application. Non-user-applicants will be able to check the progress of their application.
 
 ### Assumptions about Applicants
 
