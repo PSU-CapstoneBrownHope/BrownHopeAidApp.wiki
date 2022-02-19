@@ -9,7 +9,6 @@ This should be contrasted with **non-functional requirements**, which specify ov
 ### Primary functions
 * Track status of application/requested funding
 * Allow users to create and edit their account with Brown Hope
-* Allow BRF organization to view user profiles and update the status of aid
 
 These requirements are further detailed below.
 
@@ -27,6 +26,3 @@ Track the status of aid application including (stretch goals _italicized_):
 * Create a profile using email and password
 * Edit information that was submitted on the application
 * Metadata should be attached to profile updates for accuracy estimations
-
-### BRF Tools
-BRF volunteers should be able to view user profiles and update the status of their aid application.
