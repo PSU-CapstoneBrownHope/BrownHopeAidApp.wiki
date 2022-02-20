@@ -34,6 +34,9 @@ These are instructions to deploy this repo on a VM running on GCP.
 * Paste in the contents of `nginx_sample.txt` from the top-level directory of the repo
 * Change `server_name` to the same public IP from GCP
 
+### Reset
+Before you run the software, `Reset` the instance to make sure the firewall rules take.
+
 ### Run
 * In the top-level directory of the repo, run `sudo docker-compose up --build`
 
