@@ -16,7 +16,7 @@ These are instructions to deploy this repo on a VM running on GCP.
 * Select your instance and SSH into it
 * Install [Docker](https://docs.docker.com/engine/install/ubuntu/)
 * Install [Docker Compose](https://docs.docker.com/compose/install/)
-* `git clone` this repo
+* `git clone` the repo
 
 ### Configuring the Code
 * Place the required environment variables in `/back/.env`, primarily:
