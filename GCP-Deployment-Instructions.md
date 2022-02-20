@@ -40,3 +40,4 @@ Before you run the software, `Reset` the instance to make sure the firewall rule
 ### Run
 * In the top-level directory of the repo, run `sudo docker-compose up --build`
 * It may take a few minutes before the site is served at the IP
+* A static IP may be reserved under the VPC network product in the sidebar if desired
