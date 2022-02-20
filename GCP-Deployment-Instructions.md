@@ -27,8 +27,12 @@ These are instructions to deploy this repo on a VM running on GCP.
 * Set `server` in `front/src/util/config.ts` to the external IP of your GCP VM as a string
   * This can be found in the "Network Interfaces" section of the overview of this instance in GCP
 
-### Configuring Nginx
-* Navigate to the 
+### Configuring nginx
+* Navigate to the Ubuntu /etc directory e.g. `cd && cd ../../etc`
+* Make a new directory for nginx `sudo mkdir nginx && sudo mkdir nginx/sites-available`
+* Open `default` in that folder `sudo vim nginx/sites-available/default`
+* Paste in the contents of `nginx_sample.txt` from the top-level directory of the repo
+* Change `server_name` to the same public IP from GCP
 
 ### Run
 * In the top-level directory of the repo, run `sudo docker-compose up --build`
