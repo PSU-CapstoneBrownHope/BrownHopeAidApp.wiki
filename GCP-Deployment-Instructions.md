@@ -1,0 +1,35 @@
+These are instructions to deploy this repo on a VM running on GCP.
+
+### Create GCP project and VM
+* Navigate to cloud.google.com and create an account if you don't have one
+* Once you are logged in create a new project, unless you have one already
+* Search for or find "Compute Engine" in the sidebar
+* Click "Enable" if this API is not yet present in your project
+* Click "Create Instance"
+* "us-west1-b" is currently the most appropriate region for this instance
+* Choose whatever machine type you would like
+* Under "Boot disk", click "Change" and select Ubuntu for your OS and 20.04 LTS for the version, and click "Select"
+* Under "Firewall", allow HTTP and HTTPS traffic - this may be changed in the future
+* Click "Create"
+
+### Configuring Instance
+* Select your instance and SSH into it
+* Install [Docker](https://docs.docker.com/engine/install/ubuntu/)
+* Install [Docker Compose](https://docs.docker.com/compose/install/)
+* `git clone` this repo
+
+### Configuring the Code
+* Place the required environment variables in `/back/.env`, primarily:
+** AIRTABLE_API_KEY:"API key for your AirTable account"
+** BASE_ID:"Base ID key for AirTable base"
+* There are other non-required environment variables documented in the original project README
+* Make sure environment variables are presented as strings
+* Set `server` in `front/src/util/config.ts` to the external IP of your GCP VM as a string
+** This can be found in the "Network Interfaces" section of the overview of this instance in GCP
+
+### Configuring Nginx
+* Navigate to the 
+
+### Run
+* In the top-level directory of the repo, run `sudo docker-compose up --build`
+
