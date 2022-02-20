@@ -4,13 +4,13 @@ These are instructions to deploy this repo on a VM running on GCP.
 * Navigate to cloud.google.com and create an account if you don't have one
 * Once you are logged in create a new project, unless you have one already
 * Search for or find "Compute Engine" in the sidebar
-* Click "Enable" if this API is not yet present in your project
-* Click "Create Instance"
-* "us-west1-b" is currently the most appropriate region for this instance
+* Click `Enable` if this API is not yet present in your project
+* Click `Create Instance`
+* `us-west1-b` is currently the most appropriate region for this instance
 * Choose whatever machine type you would like
-* Under "Boot disk", click "Change" and select Ubuntu for your OS and 20.04 LTS for the version, and click "Select"
+* Under "Boot disk", click `Change` and select Ubuntu for your OS and 20.04 LTS for the version, and click `Select`
 * Under "Firewall", allow HTTP and HTTPS traffic - this may be changed in the future
-* Click "Create"
+* Click `Create`
 
 ### Configuring Instance
 * Select your instance and SSH into it
