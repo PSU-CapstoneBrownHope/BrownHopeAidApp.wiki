@@ -38,5 +38,5 @@ These are instructions to deploy this repo on a VM running on GCP.
 Before you run the software, `Reset` the instance to make sure the firewall rules take.
 
 ### Run
-In the top-level directory of the repo, run `sudo docker-compose up --build`
-
+* In the top-level directory of the repo, run `sudo docker-compose up --build`
+* It may take a few minutes before the site is served at the IP
