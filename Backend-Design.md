@@ -35,3 +35,4 @@ Password hashing implemented with [bcrypt](https://www.npmjs.com/package/bcrypt)
 Notes:
 
 [Example of caching proxy with AirTable and NodeJS](https://itnext.io/how-we-serve-millions-of-pageviews-using-a-nodejs-airtable-proxy-fdb4ec693720) 
+[Another example](https://github.com/daniloc/airtable-api-proxy)
