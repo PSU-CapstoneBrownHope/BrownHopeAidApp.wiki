@@ -24,7 +24,7 @@
     - Testing required:
       - Reliability write/read/assert
       - Load
-    - Possible solution: cashing proxy
+    - Possible solution: caching proxy
 
 - What technology are we using to implement the database?
 
