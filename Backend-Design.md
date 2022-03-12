@@ -22,7 +22,7 @@
 
 - What technology are we using to implement the backend?
 
-User authentication via[Passport](https://www.passportjs.org/)
+User authentication via [Passport](https://www.passportjs.org/)
 
 Database access via [AirTable Javascript Client](https://github.com/Airtable/airtable.js)
 
