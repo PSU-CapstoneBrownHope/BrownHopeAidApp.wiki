@@ -31,3 +31,5 @@
 [Airtable](www.airtable.com) as a database tech
 
 Database access via [AirTable Javascript Client](https://github.com/Airtable/airtable.js)
+
+![DatabaseSchema.png](images/DatabaseSchema.png)
