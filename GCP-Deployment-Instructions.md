@@ -1,4 +1,4 @@
-These are instructions to deploy this repo on a VM running on GCP.
+These are instructions to deploy this repo on a VM running on GCP. (Potentially Outdated)
 
 ### Create GCP project and VM
 * Navigate to cloud.google.com and create an account if you don't have one
