@@ -4,6 +4,7 @@
 
 - Has full user functionality including sign up, login, change information, change password and reset password. 
 - Has an effective way to communicate with the backend and calls corresponding to all offered functionality from the backend. Some are named above. 
+- To see more specifics go to functionality requirements page.
 
 ## Testing
 
