@@ -27,4 +27,6 @@
 
 Database access via [AirTable Javascript Client](https://github.com/Airtable/airtable.js)
 
+Disregard 'Human Readable Passphrases' portion of the below diagram.
+
 ![DatabaseSchema.png](images/DatabaseSchema.png)
