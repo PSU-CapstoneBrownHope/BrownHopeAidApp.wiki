@@ -6,7 +6,7 @@ This page will contain the specifications of all the functions in the frontend r
 
 Form submitted by user to sign in and allow them to access user information. It will contain an username and password and when signed in the user will be routed to their profile page.   
 
-### Change User Information Post
+## Change User Information Post
 
 Sent to backend when user needs to update their personal information on their profile. This will contain all of the fields in their user information, other than password, with any changes they have made to it.
 
