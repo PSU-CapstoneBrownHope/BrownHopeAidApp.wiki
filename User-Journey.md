@@ -1,2 +1,2 @@
-### Rough mockup of redirect page
-![redirect-mockup.png](images/redirect-mockup.png)
+### User Journey Map
+![user-journey-2.png](images/user-journey-2.png)
