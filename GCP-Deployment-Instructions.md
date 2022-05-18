@@ -17,6 +17,7 @@ These instructions assume a basic understanding of the following technologies:
 
 ### Configuring Instance
 * Click the SSH button on your instance to connect to it
+![image](https://user-images.githubusercontent.com/61202392/169169521-5d933d2d-1f19-4a97-9c20-d94a25583375.png)
 * Install [Docker](https://docs.docker.com/engine/install/ubuntu/)
 * Docker Compose should be installed with Docker, but if you have any troubles with it, try [installing it separately](https://docs.docker.com/compose/install/)
 * `git clone` the repo
@@ -27,6 +28,7 @@ These instructions assume a basic understanding of the following technologies:
 * In the left side-bar select "IP adresses"
 * Locate the entry for the VM you previously created
 * Scroll all the way to the right and click `Reserve`
+![image](https://user-images.githubusercontent.com/61202392/169169666-6590ad94-68fb-4393-b737-ddeda3fac419.png)
 * Note this IP address, this will be used later in configuration
 
 ### Configuring the Code
@@ -36,6 +38,7 @@ These instructions assume a basic understanding of the following technologies:
   * BASE_ID='Base ID key for AirTable base'
     * [Info](https://support.airtable.com/hc/en-us/articles/4405741487383-Understanding-Airtable-IDs)
   * NOREPLY_EMAIL='Email address for authentication codes'
+    * This should be an email account dedicated to sending authentication codes during user signup. It should probably not be your organization's standard support email. This account must allow "less secure sign-ons".
   * NOREPLY_PASS='Password for above email'
 * Make sure values are enclosed in quotes
 * Set `server` in `frontend/src/util/config.ts` to the external static IP of your GCP VM as a string
@@ -47,6 +50,7 @@ These instructions assume a basic understanding of the following technologies:
 
 ### Reset
 Before you run the software, `Reset` the instance to make sure the firewall rules take.
+![image](https://user-images.githubusercontent.com/61202392/169169766-da392ab8-1e4b-443b-a353-5fde13ded137.png)
 
 ### Run
 * In the top-level directory of the repo, run `sudo docker compose up --build`
