@@ -1,25 +1,28 @@
 These are instructions to deploy this repo on a VM running on GCP. (Potentially Outdated)
+These instructions assume a basic understanding of the following technologies:
+* Linux
+* Git
 
 ### Create GCP project and VM
 * Navigate to cloud.google.com and create an account if you don't have one
 * Once you are logged in create a new project, unless you have one already
-* Search for or find "Compute Engine" in the sidebar
+* Search for and click on "Compute Engine" using the search bar at the top
 * Click `Enable` if this API is not yet present in your project
 * Click `Create Instance`
-* `us-west1-b` is currently the most appropriate region for this instance
-* Choose whatever machine type you would like
+* Choose a region that is closest to your target audience - `us-west1-b` is the most appropriate region for Brown Hope
+* Choose whatever machine type you would like - a better machine will cost more but handle a greater load
 * Under "Boot disk", click `Change` and select Ubuntu for your OS and 20.04 LTS for the version, and click `Select`
-* Under "Firewall", allow HTTP and HTTPS traffic - this may be changed in the future
+* Under "Firewall", allow HTTP and HTTPS traffic
 * Click `Create`
 
 ### Configuring Instance
-* Select your instance and SSH into it
+* Click the SSH button on your instance to connect to it
 * Install [Docker](https://docs.docker.com/engine/install/ubuntu/)
-* Install [Docker Compose](https://docs.docker.com/compose/install/)
+* Docker Compose should be installed with Docker, but if you have any troubles with it, try [installing it separately](https://docs.docker.com/compose/install/)
 * `git clone` the repo
 
 ### Configuring the Code
-* Place the required environment variables in `/back/.env`, primarily:
+* Create a file in back called `.env` and place the required environment variables inside:
   * AIRTABLE_API_KEY='API key for your AirTable account'
     * [How to find](https://support.airtable.com/hc/en-us/articles/219046777-How-do-I-get-my-API-key-)
   * BASE_ID='Base ID key for AirTable base'
@@ -41,6 +44,6 @@ These are instructions to deploy this repo on a VM running on GCP. (Potentially 
 Before you run the software, `Reset` the instance to make sure the firewall rules take.
 
 ### Run
-* In the top-level directory of the repo, run `sudo docker-compose up --build`
+* In the top-level directory of the repo, run `sudo docker compose up --build`
 * It may take a few minutes before the site is served at the IP
 * A static IP may be reserved under the VPC network product in the sidebar if desired
