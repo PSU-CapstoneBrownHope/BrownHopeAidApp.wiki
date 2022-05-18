@@ -20,10 +20,13 @@ These are instructions to deploy this repo on a VM running on GCP. (Potentially 
 
 ### Configuring the Code
 * Place the required environment variables in `/back/.env`, primarily:
-  * AIRTABLE_API_KEY:'API key for your AirTable account'
-  * BASE_ID:'Base ID key for AirTable base'
-* There are other non-required environment variables documented in the original project README
-* Make sure environment variables are presented as strings
+  * AIRTABLE_API_KEY='API key for your AirTable account'
+    * [How to find](https://support.airtable.com/hc/en-us/articles/219046777-How-do-I-get-my-API-key-)
+  * BASE_ID='Base ID key for AirTable base'
+    * [Info](https://support.airtable.com/hc/en-us/articles/4405741487383-Understanding-Airtable-IDs)
+  * NOREPLY_EMAIL='Email address for authentication codes'
+  * NOREPLY_PASS='Password for above email'
+* Make sure values are enclosed in quotes
 * Set `server` in `front/src/util/config.ts` to the external IP of your GCP VM as a string
   * This can be found in the "Network Interfaces" section of the overview of this instance in GCP
 
