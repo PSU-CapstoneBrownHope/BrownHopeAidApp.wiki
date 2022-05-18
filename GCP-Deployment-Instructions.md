@@ -1,6 +1,6 @@
 These are instructions to deploy this repo on a VM running on GCP. (Potentially Outdated)
 These instructions assume a basic understanding of the following technologies:
-* Linux
+* Linux command line
 * Git
 
 ### Create GCP project and VM
@@ -20,6 +20,14 @@ These instructions assume a basic understanding of the following technologies:
 * Install [Docker](https://docs.docker.com/engine/install/ubuntu/)
 * Docker Compose should be installed with Docker, but if you have any troubles with it, try [installing it separately](https://docs.docker.com/compose/install/)
 * `git clone` the repo
+* `git checkout production` for the most recent stable version
+
+### Reserving static IP
+* In the GCP cloud console, use the search bar to select "VPC Networks"
+* In the left side-bar select "IP adresses"
+* Locate the entry for the VM you previously created
+* Scroll all the way to the right and click `Reserve`
+* Note this IP address, this will be used later in configuration
 
 ### Configuring the Code
 * Create a file in back called `.env` and place the required environment variables inside:
@@ -30,20 +38,21 @@ These instructions assume a basic understanding of the following technologies:
   * NOREPLY_EMAIL='Email address for authentication codes'
   * NOREPLY_PASS='Password for above email'
 * Make sure values are enclosed in quotes
-* Set `server` in `front/src/util/config.ts` to the external IP of your GCP VM as a string
-  * This can be found in the "Network Interfaces" section of the overview of this instance in GCP
+* Set `server` in `frontend/src/util/config.ts` to the external static IP of your GCP VM as a string
 
 ### Configuring nginx
-* Navigate to the Ubuntu /etc directory e.g. `cd && cd ../../etc`
-* Make a new directory for nginx `sudo mkdir nginx && sudo mkdir nginx/sites-available`
-* Open `default` in that folder `sudo vim nginx/sites-available/default`
-* Paste in the contents of `nginx_sample.txt` from the top-level directory of the repo
-* Change `server_name` to the same public IP from GCP
+* Make a new directory for nginx `/etc/nginx/sites-available/`
+* Copy the `default` file from the top level of the repository into this new folder
+* Change `server_name` in this file to the same public IP from GCP
 
 ### Reset
 Before you run the software, `Reset` the instance to make sure the firewall rules take.
 
 ### Run
 * In the top-level directory of the repo, run `sudo docker compose up --build`
-* It may take a few minutes before the site is served at the IP
-* A static IP may be reserved under the VPC network product in the sidebar if desired
+* It may take a few minutes before the site is served at the IP (make sure you are visiting the http version unless you have configured https)
+
+### Maintenance
+* To shut down the software gracefully, run `sudo docker compose down`
+* You can use `sudo docker compose ps` to see the status of the individual components (front, back, and nginx)
+* If you don't always need the site running, you can save money by turning off the VM in GCP
