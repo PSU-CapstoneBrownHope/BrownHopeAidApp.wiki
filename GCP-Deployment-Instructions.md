@@ -53,10 +53,20 @@ Before you run the software, `Reset` the instance to make sure the firewall rule
 ![image](https://user-images.githubusercontent.com/61202392/169169766-da392ab8-1e4b-443b-a353-5fde13ded137.png)
 
 ### Run
-* In the top-level directory of the repo, run `sudo docker compose up --build`
-* It may take a few minutes before the site is served at the IP (make sure you are visiting the http version unless you have configured https)
+* In the top-level directory of the repo, run `sudo docker compose -f docker-compose.dev.yml up --build`
+* It may take a few minutes before the site is served at the IP (make sure you are visiting the http version)
+
+### Configure HTTPS
+This is adapted from [this tutorial](https://mindsers.blog/post/https-using-nginx-certbot-docker/)
+* Buy a domain or allocate a subdomain from your existing domain and point it to the static public IP you reserved
+* While the software is running on the VM, run this command on the VM from the top level directory of the repo `sudo docker compose run --rm  certbot certonly --webroot --webroot-path /var/www/certbot/ -d yourdomainhere.org` making sure to insert your domain
+* You should be prompted a few times and then presented with a success message about receiving certificates
+* Stop the containers with `sudo docker compose down`
+* Start them back up in production mode with `sudo docker compose up --build` **this is the command you should use to start the containers from now on**
+* You should see the site served at your domain with a valid certificate
 
 ### Maintenance
 * To shut down the software gracefully, run `sudo docker compose down`
+* SSL certs need to be renewed **every 3 months**, to renew them, run this command in the top level directory of the repo `sudo docker compose run --rm certbot renew` or set up a cron job to do that for you (can be as often as you like, won't let you renew unless you are up for renewal)
 * You can use `sudo docker compose ps` to see the status of the individual components (front, back, and nginx)
 * If you don't always need the site running, you can save money by turning off the VM in GCP
