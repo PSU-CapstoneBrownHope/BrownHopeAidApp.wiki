@@ -1,4 +1,4 @@
-These are instructions to deploy this repo on a VM running on GCP. (Potentially Outdated)
+These are instructions to deploy this repo on a VM running on GCP.
 These instructions assume a basic understanding of the following technologies:
 * Linux command line
 * Git
