@@ -41,7 +41,7 @@ These instructions assume a basic understanding of the following technologies:
     * This should be an email account dedicated to sending authentication codes during user signup. It should probably not be your organization's standard support email. This account must allow "less secure sign-ons".
   * NOREPLY_PASS='Password for above email'
 * Make sure values are enclosed in quotes
-* Set `server` in `frontend/src/util/config.ts` to the external static IP of your GCP VM as a string
+* Set `server` in `frontend/src/util/config.ts` to the external static IP of your GCP VM as a string, prefixed by `http://`
 
 ### Configuring nginx
 * Make a new directory for nginx `/etc/nginx/sites-available/`
@@ -62,6 +62,7 @@ This is adapted from [this tutorial](https://mindsers.blog/post/https-using-ngin
 * While the software is running on the VM, run this command on the VM from the top level directory of the repo `sudo docker compose run --rm  certbot certonly --webroot --webroot-path /var/www/certbot/ -d yourdomainhere.org` making sure to insert your domain
 * You should be prompted a few times and then presented with a success message about receiving certificates
 * Stop the containers with `sudo docker compose down`
+* Set `server` in `frontend/src/util/config.ts` to your domain, prefixed by `https://`
 * Start them back up in production mode with `sudo docker compose up --build` **this is the command you should use to start the containers from now on**
 * You should see the site served at your domain with a valid certificate
 
