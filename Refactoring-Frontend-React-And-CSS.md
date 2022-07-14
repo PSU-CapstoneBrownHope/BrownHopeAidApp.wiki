@@ -17,6 +17,8 @@ This page contains the research performed to refactor the frontend. The goal is 
 
 ### Props: (Insert Image from ReactJs Props children)
 - All props can be passed in by just putting them in side like a html attribute, or for children, just by wrapping them like an html element
+- Props are passed in like a function parameters, and state is like variables inside of a function
+- 
 
 
 ### Composition:
