@@ -9,7 +9,7 @@ This page contains the research performed to refactor the frontend. The goal is 
 4. What bootstrap classes could be used to assist in making appearance more consistent?
 5. JSX Element or React.Component better for optimization?
 6. How to incorporate props more effectively?
-7. How can we switch from inheritance to composition? [Notes](#Composition vs Inheritance) (https://reactjs.org/docs/composition-vs-inheritance.html )
+7. How can we switch from inheritance to composition? [Notes](#Composition) (https://reactjs.org/docs/composition-vs-inheritance.html )
 8. What is difference between Props and State? [Notes](#Props)
 9. What CSS classes can be renamed? 
 
@@ -19,7 +19,7 @@ This page contains the research performed to refactor the frontend. The goal is 
 - All props can be passed in by just putting them in side like a html attribute, or for children, just by wrapping them like an html element
 
 
-### Composition vs Inheritance:
+### Composition:
 - Some components don’t know their children ahead of time, so using children props to pass children directly into their output
 - Don’t inherit, specialize. Have a specialized component call the base component with the needed props. 
 - Inheritance is absolutely not recommended so getting away from this is a very high priority
