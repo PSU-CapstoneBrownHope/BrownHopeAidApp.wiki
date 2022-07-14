@@ -4,7 +4,7 @@ This page contains the research performed to refactor the frontend. The goal is 
 
 ## QUESTIONS TO ANSWER:
 1. What is the best practice for structure?
-2. How do we optimize performance? (i.e. don’t rerender whole page as much)
+2. How do we optimize performance? (i.e. don’t rerender whole page as much) [Notes](#Optimization)
 3. What components could be replaced with bespoke react assets?
 4. What bootstrap classes could be used to assist in making appearance more consistent?
 5. JSX Element or React.Component better for optimization?
@@ -13,7 +13,13 @@ This page contains the research performed to refactor the frontend. The goal is 
 8. What is difference between Props and State? [Notes](#Props)
 9. What CSS classes can be renamed? 
 
-## NOTES
+## NOTES:
+
+### Structure:
+
+
+### Optimization:
+- Wait to update form state until a field is blurred or form is submitted. This could help with cursor and scroll positions as well, preventing unnecessary re-rendering. 
 
 ### Props: (Insert Image from ReactJs Props children)
 - All props can be passed in by just putting them in side like a html attribute, or for children, just by wrapping them like an html element
@@ -25,6 +31,7 @@ This page contains the research performed to refactor the frontend. The goal is 
 - Some components don’t know their children ahead of time, so using children props to pass children directly into their output
 - Don’t inherit, specialize. Have a specialized component call the base component with the needed props. 
 - Inheritance is absolutely not recommended so getting away from this is a very high priority
+
 
 
 ## ANSWERS:
