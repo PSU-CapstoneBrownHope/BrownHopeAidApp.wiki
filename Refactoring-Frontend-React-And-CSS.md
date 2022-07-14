@@ -1,0 +1,27 @@
+# Refactoring Work
+
+This page contains the research performed to refactor the frontend. The goal is to ask questions, aggregate notes and resources and then distill them into answers that can be translated into actionable issues. 
+
+## QUESTIONS TO ANSWER:
+1. What is the best practice for structure?
+2. How do we optimize performance? (i.e. don’t rerender whole page as much)
+3. What components could be replaced with bespoke react assets?
+4. What bootstrap classes could be used to assist in making appearance more consistent?
+5. JSX Element or React.Component better for optimization?
+6. How to incorporate props more effectively?
+7. How can we switch from inheritance to composition? (https://reactjs.org/docs/composition-vs-inheritance.html )
+8. What is difference between Props and State?
+
+## NOTES
+
+### Props: (Insert Image from ReactJs Props children)
+- All props can be passed in by just putting them in side like a html attribute, or for children, just by wrapping them like an html element
+
+
+### Composition vs Inheritance:
+- Some components don’t know their children ahead of time, so using children props to pass children directly into their output
+- Don’t inherit, specialize. Have a specialized component call the base component with the needed props. 
+- Inheritance is absolutely not recommended so getting away from this is a very high priority
+
+
+## ANSWERS:
