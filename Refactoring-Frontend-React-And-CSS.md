@@ -3,7 +3,7 @@
 This page contains the research performed to refactor the frontend. The goal is to ask questions, aggregate notes and resources and then distill them into answers that can be translated into actionable issues. 
 
 ## QUESTIONS TO ANSWER:
-1. What is the best practice for structure?
+1. What is the best practice for structure? [Notes](#Structure)
 2. How do we optimize performance? (i.e. don’t rerender whole page as much) [Notes](#Optimization)
 3. What components could be replaced with bespoke react assets?
 4. What bootstrap classes could be used to assist in making appearance more consistent?
@@ -16,7 +16,9 @@ This page contains the research performed to refactor the frontend. The goal is 
 ## NOTES:
 
 ### Structure:
-
+- Create reusable input fields and buttons separate from form.
+- Remove loop to create fields and buttons? Seems best practice is to create each page from the elements present so a loop may be causing optimization issues (look into more).
+- 
 
 ### Optimization:
 - Wait to update form state until a field is blurred or form is submitted. This could help with cursor and scroll positions as well, preventing unnecessary re-rendering. 
@@ -24,7 +26,7 @@ This page contains the research performed to refactor the frontend. The goal is 
 ### Props: (Insert Image from ReactJs Props children)
 - All props can be passed in by just putting them in side like a html attribute, or for children, just by wrapping them like an html element
 - Props are passed in like a function parameters, and state is like variables inside of a function
-- 
+- Props like state, will cause a re-render when used to update information on the screen. This could be another reason to use the on blur method. 
 
 
 ### Composition:
