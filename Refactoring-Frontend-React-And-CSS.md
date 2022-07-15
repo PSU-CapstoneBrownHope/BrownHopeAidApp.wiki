@@ -12,13 +12,17 @@ This page contains the research performed to refactor the frontend. The goal is 
 7. How can we switch from inheritance to composition? [Notes](#Composition)
 8. What is difference between Props and State? [Notes](#Props)
 9. What CSS classes can be renamed? 
+10. How can Forms be Improved?
 
 ## NOTES:
 
 ### Structure:
 - Create reusable input fields and buttons separate from form.
 - Remove loop to create fields and buttons? Seems best practice is to create each page from the elements present so a loop may be causing optimization issues (look into more).
-- 
+- Change components to views, have folder for each page with page and form in separate files. 
+- Separate Utils by what they do i.e. are they dedicated to a single page or a more general util?
+- Use of "this" keyword and moving functions back into their base page class. 
+- Generalize calls to backend
 
 ### Optimization:
 - Wait to update form state until a field is blurred or form is submitted. This could help with cursor and scroll positions as well, preventing unnecessary re-rendering. 
@@ -34,6 +38,21 @@ This page contains the research performed to refactor the frontend. The goal is 
 - Don’t inherit, specialize. Have a specialized component call the base component with the needed props. 
 - Inheritance is absolutely not recommended so getting away from this is a very high priority
 
+### Forms: 
+- Set form state with a partial state so it merges only changed elements
+```javascript
+this.setState({
+  [name]: value
+});
+
+// ...
+
+var partialState = {};
+partialState[name] = value;
+this.setState(partialState);
+```
+
+ 
 
 
 ## ANSWERS:
