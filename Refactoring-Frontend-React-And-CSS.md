@@ -45,7 +45,7 @@ this.setState({
   [name]: value
 });
 
-// ...
+// Is Equivalent
 
 var partialState = {};
 partialState[name] = value;
