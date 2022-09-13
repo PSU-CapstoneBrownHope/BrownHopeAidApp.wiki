@@ -5,7 +5,7 @@ Each page is created from util files which describe the fields and buttons for t
 | Folder or File | Use |
 | ----|----|
 | src/util | files with utility functions, and util files describing the form to be seen on each page |
-| src/util/formUtil.tsx | This file constructs the forms from other files in the folder |
+| src/Components/Partials/Form.tsx| This file constructs the forms from other files in the folder |
 | src/util/userFunctions.ts | contains the code for checking login status and logging out |
 | src/util/inputUtil.ts | Contains interfaces for fields, forms and buttons along with general input utility functions| 
 | src/styles | Holds fonts and css files |
