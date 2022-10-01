@@ -143,6 +143,7 @@ Every submit function defined by a form has an afterSubmit function that is held
 
 ## React Elements
 
+The partials used by every form are the functional components InputField, button which are used by the class component form. The form component contains the state and the functional components have props passed to them. This allows for less re-rendering. 
 
 
 
